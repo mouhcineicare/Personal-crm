@@ -9,6 +9,7 @@ const NAV = [
   { href: '/roadmap', label: 'Roadmap', icon: '◉' },
   { href: '/contacts', label: 'Contacts', icon: '◎' },
   { href: '/notes', label: 'Notes', icon: '◐' },
+  { href: '/guides', label: 'Guides', icon: '◑' },
 ]
 
 export default function Sidebar({ email }: { email: string }) {

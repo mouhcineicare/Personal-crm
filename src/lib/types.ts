@@ -42,3 +42,29 @@ export const BRANDS: { value: Brand; label: string; emoji: string; color: string
 ]
 
 export const BRAND_MAP = Object.fromEntries(BRANDS.map((b) => [b.value, b])) as Record<Brand, typeof BRANDS[0]>
+
+export type CarType = 'suv' | 'sedan' | 'hatch' | 'pack'
+
+export const CAR_TYPES: { value: CarType; label: string }[] = [
+  { value: 'suv', label: 'SUV' },
+  { value: 'sedan', label: 'Sedan' },
+  { value: 'hatch', label: 'Hatch' },
+  { value: 'pack', label: 'Pack' },
+]
+
+export interface GuideSet {
+  id: string
+  user_id: string
+  car_type: CarType
+  name: string
+  created_at: string
+  guide_shots?: GuideShot[]
+}
+
+export interface GuideShot {
+  id: string
+  guide_set_id: string
+  label: string
+  shot_order: number
+  created_at: string
+}
